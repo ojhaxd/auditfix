@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Chautari</title>
+    <style>
+      :root { --vh: 1vh; }
+      body { background: black; margin: 0; height: calc(var(--vh, 1vh) * 100); overflow: hidden; font-family: sans-serif; }
+      .scrollbar-hide::-webkit-scrollbar { display: none; }
+      @keyframes scrollText { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+      .animate-scroll { animation: scrollText 10s linear infinite; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
